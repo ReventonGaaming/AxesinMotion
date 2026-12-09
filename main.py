@@ -179,6 +179,10 @@ async def on_message(message):
             reponse = random.choice(["bro asking a question", "titi kaka"])
         elif "you dumb" in contenu_texte:
             reponse = random.choice(["ok son", "@lv5 guys i saw the more clever guy on the server !"])
+        elif any(phrase in contenu_texte for phrase in ["genai", "golden ages"]):
+            reponse = random.choice(["wdym ? you mean the server who thinks their game are peak", "i never heard that on my entire bot life"])
+        elif "you lying" in contenu_texte:
+            reponse = "no"
             
         else:
             # Réponse par défaut
@@ -213,6 +217,10 @@ async def axesinmotion_cmd(interaction: discord.Interaction):
 @bot.tree.command(name="ragebait", description="Affiche si le bot est ragebait")
 async def ragebait_cmd(interaction: discord.Interaction):
     await interaction.response.send_message("no, i'm not ! I'm a kind bot, i know this is what you meant 🫵")
+
+@bot.tree.command(name="genai", description="Affiche que le bot pense du bot genai")
+async def genai_cmd(interaction:discord.Interaction):
+    await interaction.response.send_message("what is this ? is that a gubby ?")
 
 # ==========================================
 # 5. LANCEMENT DU BOT
