@@ -186,9 +186,9 @@ async def on_message(message):
         elif any(phrase in contenu_texte for phrase in ["dang", "damn"]):
             reponse = random.choice(["🤣🥹", "*oh yeah*"])
         elif "edit" in contenu_texte:
-            reponse = ".edit 😭..😭🐢🐢//../🐢🥹.🤣🤣🥹./🥹☺️🫡??€€.€..😝🫡.😝🤨.😝🤨🏆€...🏆🪏🤔👀"
+            reponse = ".edit 😭..😭🐢🐢//../🐢🥹.🤣🤣🥹./🥹☺️🫡??..😝🫡.😝🤨.😝/🤨🏆...🏆🪏🤔👀"
               
-            else:
+        else:
             # Réponse par défaut
             reponse = random.choice(["do you want to talking ?", "did you pinged me ?", "Hey 👋", "did someone pinged me ?"])
 
