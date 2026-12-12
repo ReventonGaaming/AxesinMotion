@@ -186,7 +186,7 @@ async def on_message(message):
         elif any(phrase in contenu_texte for phrase in ["dang", "damn"]):
             reponse = random.choice(["🤣🥹", "*oh yeah*"])
         elif "edit" in contenu_texte:
-            reponse = ".edit 😭..😭🐢🐢//../🐢🥹.🤣🤣🥹./🥹☺️🫡??..😝🫡.😝🤨.😝/🤨🏆...🏆🪏🤔👀"
+            reponse = random.choice([".edit 😭..😭🐢🐢//../🐢🥹.🤣🤣🥹./🥹☺️🫡??..😝🫡.😝🤨.😝/🤨🏆...🏆🪏🤔👀", ".edit 🤞!//🤔..😉.🗿+?😉.//🗿🗿😘🥺//😘🤨🤬/0.👿🤡💩?!🐢.🐢🪏😉.☮️🔥", ".edit/🤣🤨..🤨👿/.☺️?'😵..🤠/🫩😥💓-./?♥️🎊//🧐..🫣🏆/🏆??😵😉.👿.🤠"])
               
         else:
             # Réponse par défaut
