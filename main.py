@@ -147,6 +147,8 @@ async def on_message(message):
             reponse = random.choice(["hehe", "😎"])
         elif "capital of axesinmotion" in contenu_texte:
             reponse = "me!"
+        elif any(phrase in contenu_texte for phrase in ["thx", "thanks", "ty"]):
+            reponse = "👍"
         elif "capital of ecds" in contenu_texte:
             reponse = "axesinmotion 😏"
         elif "bro" in contenu_texte:
