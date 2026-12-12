@@ -137,7 +137,7 @@ async def on_message(message):
             reponse = random.choice(["yoo", "hi, what's up ?", "hey!"])
         elif "yes" in contenu_texte:
             reponse = random.choice(["w", "ok", "okay"])
-        elif "no" in contenu_texte:
+        elif any(phrase in contenu_texte for phrase in ["nope", "noo"]):
             reponse = random.choice(["k", "😶", "L"])
         elif any(phrase in contenu_texte for phrase in ["hello", "hey"]):
             reponse = random.choice(["helloo", "yo", "hey!"])
