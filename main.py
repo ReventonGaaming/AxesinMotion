@@ -188,7 +188,7 @@ async def on_message(message):
         elif "fah" in contenu_texte:
             reponse = "."
         elif "eee" in contenu_texte:
-            reponse = ":EEE:
+            reponse = ":EEE:"
         elif any(phrase in contenu_texte for phrase in ["stop", "stooop", "stooooop"]):
             reponse = random.choice(["ok, let's stop", "the most difficult in a life is to stop talking, even for me 🏆"])
         elif any(phrase in contenu_texte for phrase in ["dang", "damn"]):
