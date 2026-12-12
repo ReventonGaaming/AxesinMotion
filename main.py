@@ -177,12 +177,14 @@ async def on_message(message):
             reponse = "bruh"
         elif "what ???" in contenu_texte:
             reponse = random.choice(["bro asking a question", "titi kaka"])
-        elif "you dumb" in contenu_texte:
+        elif any(phrase in contenu_texte for phrase in ["you'er dumb", "you're so dumb", "you're dumb"]):
             reponse = random.choice(["ok son", "@lv5 guys i saw the more clever guy on the server !"])
         elif any(phrase in contenu_texte for phrase in ["goldenages", "golden ages"]):
             reponse = random.choice(["wdym ? you mean the server who thinks their games are peak?", "i never heard that on my entire bot life"])
         elif "you lying" in contenu_texte:
             reponse = "no"
+        elif "fah" in contenu_texte:
+            reponse = "."
         elif any(phrase in contenu_texte for phrase in ["dang", "damn"]):
             reponse = random.choice(["🤣🥹", "*oh yeah*"])
         elif "edit" in contenu_texte:
