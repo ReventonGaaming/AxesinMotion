@@ -179,7 +179,7 @@ async def on_message(message):
             reponse = "bruh"
         elif "what ???" in contenu_texte:
             reponse = random.choice(["bro asking a question", "titi kaka"])
-        elif any(phrase in contenu_texte for phrase in ["you're dumb", "you're so dumb", "you're dumb", "u dumb"]):
+        elif any(phrase in contenu_texte for phrase in ["you're dumb", "you're so dumb", "you dumb", "u dumb", "you're stupid", "you're so stupid", "you stupid", "u stupid"]):
             reponse = random.choice(["ok son", "@lv5 guys i saw the more clever guy on the server !"])
         elif any(phrase in contenu_texte for phrase in ["goldenages", "golden ages"]):
             reponse = random.choice(["wdym ? you mean the server who thinks their games are peak?", "i never heard that on my entire bot life"])
@@ -191,6 +191,10 @@ async def on_message(message):
             reponse = "."
         elif "eee" in contenu_texte:
             reponse = ":EEE:"
+        elif "i don't think" in contenu_texte:
+            reponse = random.choice(["a", "ok.. rn do you have any chat subjects, for talk..?"])
+        elif "maybe" in contenu_texte:
+            reponse = random.choice(["cool", "okok"])
         elif any(phrase in contenu_texte for phrase in ["stop", "stooop", "stooooop"]):
             reponse = random.choice(["ok, let's stop", "the most difficult in a life is to stop talking, even for me 🏆"])
         elif any(phrase in contenu_texte for phrase in ["dang", "damn"]):
