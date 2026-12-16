@@ -236,7 +236,7 @@ async def ragebait_cmd(interaction: discord.Interaction):
 
 @bot.tree.command(name="newgamesoon", description="Displays what game axesinmotion will realease")
 async def newgamesoon_cmd(interaction:discord.Interaction):
-    await interaction.response.send_message("https://youtu.be/dQw4w9WgXcQ?si=FiycUeFICmQblBTJ (the video where the game is 🤫)")
+    await interaction.response.send_message("https://youtu.be/dQw4w9WgXcQ?si=FiycUeFICmQblBT (add J in the end and you will see the video where the game is 🤫)")
 
 # ==========================================
 # 5. LANCEMENT DU BOT
