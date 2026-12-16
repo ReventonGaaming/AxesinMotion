@@ -59,9 +59,7 @@ async def on_message(message):
     if is_mentioned:
         reponse = None
 
-        if "how are you" in contenu_texte:
-            reponse = random.choice(["good, i'm happy cause ecds hit 1b downloads recently","felling good, my team is so peak btw 😏", "sure, i feel good 🤝", "good👌"])
-        elif "capital of albania" in contenu_texte:
+        if "capital of albania" in contenu_texte:
             reponse = "tirana!"
         elif "capital of germany" in contenu_texte:
             reponse = "berlin!"
@@ -113,6 +111,8 @@ async def on_message(message):
             reponse = "tunis!"
         elif "i need something" in contenu_texte:
             reponse = "tell me 🪎"
+        elif any(phrase in contenu_texte for phrase in ["how are you", "how r you", "how r u"]):
+            reponse = random.choice(["good, i'm happy cause ecds hit 1b downloads recently","felling good, my team is so peak 😏", "sure, i feel good 🤝", "good👌"])
         elif any(phrase in contenu_texte for phrase in ["what game you like the most", "what's your favorite game"]):
             reponse = random.choice(["ecds, that's so peak!", "extreme car driving simulator, for sure!"])
         elif any(phrase in contenu_texte for phrase in ["what do you think about multi-verse driving simulator","do you like multi-verse driving simulator","do you like mvds", "what do you think about mvds"]):
@@ -141,8 +141,8 @@ async def on_message(message):
             reponse = random.choice(["k", "😶", "L"])
         elif any(phrase in contenu_texte for phrase in ["hello", "hey"]):
             reponse = random.choice(["helloo", "yo", "hey!"])
-        elif "lagaxesinmotion3" in contenu_texte :
-            reponse = "eeee_laaaaagg!!!!-------eEeEEE"
+        elif "lagaxesinmotion4" in contenu_texte :
+            reponse = "eeee_laaaaagg!!🐢🐢!!-------eEeE🐢EE"
         elif any(phrase in contenu_texte for phrase in ["lol", "lmao", "lmfao"]):
             reponse = random.choice(["hehe", "😎"])
         elif "capital of axesinmotion" in contenu_texte:
@@ -153,12 +153,10 @@ async def on_message(message):
             reponse = "axesinmotion 😏"
         elif "bro" in contenu_texte:
             reponse = random.choice(["what", "wha"])
-        elif "what's up" in contenu_texte:
-            reponse = random.choice(["bro i'm feeling so good, ecds hit 1b recently, that's freaking crazy!", "goood, what's up?"])
         elif any(phrase in contenu_texte for phrase in ["hi!", "hai!"]):
             reponse = random.choice(["hi👋", "hii"])
         elif "of course" in contenu_texte:
-            reponse = random.choice(["yay 👏, what you want to talk?", "okay! so what for chatting ?"])
+            reponse = random.choice(["yay 👏", "okay!"])
         elif "idk" in contenu_texte:
             reponse = random.choice(["hummm, ok.. do you know axesinmotion team is real peak?", "oh.. do you know the capital of france is paris?"])
         elif "ragebait" in contenu_texte:
@@ -172,12 +170,12 @@ async def on_message(message):
         elif "son" in contenu_texte:
             reponse = random.choice(["i think that deserves a thunderous round of applause", "what a dad"])
         elif any(phrase in contenu_texte for phrase in ["wsp", "what's up"]):
-            reponse = random.choice(["hello", "what + s + up = what's up. wth"])
+            reponse = random.choice(["goood! and you wsp ?", "bro i'm feeling so good, ecds hit 1b recently, that's freaking crazy!", "what + s + up = what's up. wth"])
         elif any(phrase in contenu_texte for phrase in ["hru", "uru ?"]):
             reponse = random.choice(["???", "bro what ??"])
         elif any(phrase in contenu_texte for phrase in ["bruh", "bru"]):
             reponse = "bruh"
-        elif "what ???" in contenu_texte:
+        elif "what ?" in contenu_texte:
             reponse = random.choice(["bro asking a question", "titi kaka"])
         elif any(phrase in contenu_texte for phrase in ["you're dumb", "you're so dumb", "you dumb", "u dumb", "you're stupid", "you're so stupid", "you stupid", "u stupid"]):
             reponse = random.choice(["ok son", "@lv5 guys i saw the more clever guy on the server !"])
