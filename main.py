@@ -234,8 +234,8 @@ async def axesinmotion_cmd(interaction: discord.Interaction):
 async def ragebait_cmd(interaction: discord.Interaction):
     await interaction.response.send_message("no, i'm not ! I'm a kind bot, i know this is what you meant 🫵")
 
-@bot.tree.command(name="NewGameSoon", description="Displays what game axesinmotion will realease")
-async def NewGameSoon_cmd(interaction:discord.Interaction):
+@bot.tree.command(name="newgamesoon", description="Displays what game axesinmotion will realease")
+async def newgamesoon_cmd(interaction:discord.Interaction):
     await interaction.response.send_message("https://youtu.be/dQw4w9WgXcQ?si=FiycUeFICmQblBTJ (the video where the game is 🤫)")
 
 # ==========================================
