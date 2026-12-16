@@ -213,10 +213,10 @@ async def on_message(message):
 # 4. COMMANDES SLASH
 # ==========================================
     
-@bot.tree.command(name="ping", description="Vérifie la latence du bot")
+@bot.tree.command(name="ping", description="Check gateway latency")
 async def ping(interaction: discord.Interaction):
     latency = round(bot.latency * 1000)
-    await interaction.response.send_message(f"Pong ! Gateway latency : {latency} ms.")
+    await interaction.response.send_message(f"pong ! gateway latency : {latency} ms.")
     
 @bot.tree.command(name="greeting", description="Say hi to the bot")
 async def bonjour(interaction: discord.Interaction):
@@ -236,7 +236,7 @@ async def ragebait_cmd(interaction: discord.Interaction):
 
 @bot.tree.command(name="newgamesoon", description="Displays what game axesinmotion will realease")
 async def newgamesoon_cmd(interaction:discord.Interaction):
-    await interaction.response.send_message("Here is the game name 🤫 : ||never gonna give you up||")
+    await interaction.response.send_message("here is the game name 🤫 : ||never gonna give you up||")
 
 # ==========================================
 # 5. LANCEMENT DU BOT
