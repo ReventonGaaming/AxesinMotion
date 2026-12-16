@@ -213,7 +213,7 @@ async def on_message(message):
 # 4. COMMANDES SLASH
 # ==========================================
     
-@bot.tree.command(name="ping", description="Check gateway latency")
+@bot.tree.command(name="ping", description="Check the bot latency")
 async def ping(interaction: discord.Interaction):
     latency = round(bot.latency * 1000)
     await interaction.response.send_message(f"pong ! gateway latency : {latency} ms.")
