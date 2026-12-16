@@ -216,27 +216,27 @@ async def on_message(message):
 @bot.tree.command(name="ping", description="Vérifie la latence du bot")
 async def ping(interaction: discord.Interaction):
     latency = round(bot.latency * 1000)
-    await interaction.response.send_message(f"Pong ! Latence de la passerelle : {latency} ms.")
+    await interaction.response.send_message(f"Pong ! Gateway latency : {latency} ms.")
     
-@bot.tree.command(name="greeting", description="Dis bonjour au bot")
+@bot.tree.command(name="greeting", description="Say hi to the bot")
 async def bonjour(interaction: discord.Interaction):
     await interaction.response.send_message("hi, i'm axesinmotionxD, let's chat!")
     
-@bot.tree.command(name="mvds", description="Affiche ce que pense le bot du jeu mvds")
+@bot.tree.command(name="mvds", description="Displays what the bot thinks of the game mvds")
 async def mvds_cmd(interaction: discord.Interaction):
     await interaction.response.send_message("mvds ? Humm i think it's a pretty good game, but ecds is 1b downloads, so that game is cook xD")
     
-@bot.tree.command(name="axesinmotion", description="Affiche ce qu'est axesinmotion, selon lui")
+@bot.tree.command(name="axesinmotion", description="Displays what is axesinmotion, according to him")
 async def axesinmotion_cmd(interaction: discord.Interaction):
     await interaction.response.send_message("is the best game enterprise, the youtuber vicky lol gaming is famous because of it, and is known throughout the entire world 🗿!")
 
-@bot.tree.command(name="ragebait", description="Affiche si le bot est ragebait")
+@bot.tree.command(name="ragebait", description="Displays if the bot is ragebait")
 async def ragebait_cmd(interaction: discord.Interaction):
     await interaction.response.send_message("no, i'm not ! I'm a kind bot, i know this is what you meant 🫵")
 
-@bot.tree.command(name="genai", description="Affiche que le bot pense du bot genai")
-async def genai_cmd(interaction:discord.Interaction):
-    await interaction.response.send_message("what is this ? is that a gubby ?")
+@bot.tree.command(name="new game soon..", description="Displays what game axesinmotion will realease")
+async def newgamesoon_cmd(interaction:discord.Interaction):
+    await interaction.response.send_message("https://youtu.be/dQw4w9WgXcQ?si=FiycUeFICmQblBTJ (the video where the game is 🤫)")
 
 # ==========================================
 # 5. LANCEMENT DU BOT
