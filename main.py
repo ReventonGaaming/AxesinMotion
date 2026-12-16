@@ -133,7 +133,7 @@ async def on_message(message):
             reponse = random.choice(["later, but peak update will coming 😏", "i just can tell you the update will be peak!"])
         elif any(phrase in contenu_texte for phrase in ["are you the creator of ecds", "is that the creator of ecds acc", "are you axesinmotion", "you created ecds"]):
             reponse = random.choice(["i'm not the real axesinmotion, but the best bot version of him!", "dude, i'm AxesinMotionxD, the best bot forever XD"])
-        elif "yo!" in contenu_texte:
+        elif any(phrase in contenu_texte for phrase in ["yo!", "yoo"]):
             reponse = random.choice(["yoo", "hi, what's up ?", "hey!"])
         elif "yes" in contenu_texte:
             reponse = random.choice(["w", "ok", "okay"])
