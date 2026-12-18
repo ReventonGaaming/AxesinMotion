@@ -217,9 +217,13 @@ async def on_message(message):
 async def ping(interaction: discord.Interaction):
     latency = round(bot.latency * 1000)
     await interaction.response.send_message(f"pong ! gateway latency : {latency} ms.")
+
+@bot.tree.command(name="bruh", description="Says bruh")
+async def bruh_cmd(interaction: discord.Interaction):
+    await interaction.response.send_message(".edit bruh")
     
 @bot.tree.command(name="greeting", description="Say hi to the bot")
-async def bonjour(interaction: discord.Interaction):
+async def greeting_cmd(interaction: discord.Interaction):
     await interaction.response.send_message("hi, i'm axesinmotionxD, let's chat!")
     
 @bot.tree.command(name="mvds", description="Displays what the bot thinks of the game mvds")
