@@ -218,7 +218,7 @@ async def ping(interaction: discord.Interaction):
     latency = round(bot.latency * 1000)
     await interaction.response.send_message(f"pong ! gateway latency : {latency} ms.")
 
-@bot.tree.command(name="bruh", description="Says bruh")
+@bot.tree.command(name="bruh", description="Says bruh for edit")
 async def bruh_cmd(interaction: discord.Interaction):
     await interaction.response.send_message(".edit bruh")
     
