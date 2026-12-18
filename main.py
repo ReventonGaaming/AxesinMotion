@@ -157,6 +157,16 @@ async def on_message(message):
             reponse = "me!"
         elif any(phrase in contenu_texte for phrase in ["thx", "thanks", "ty"]):
             reponse = "👍"
+        elif "i'm bored" in contenu_texte:
+            reponse = "so let's chat!"
+        elif "how is extreme car driving simulator" in contenu_texte:
+            reponse = "really cool, and reached 1b downloads recently!"
+        elif "is it good to get mods" in contenu_texte:
+            reponse = "they made my games excellent, so yeah"
+        elif "wow" in contenu_texte:
+            reponse = "hehe"
+        elif "???" in contenu_texte:
+            reponse = ".edit : ???"
         elif "capital of ecds" in contenu_texte:
             reponse = "axesinmotion 😏"
         elif "bro" in contenu_texte:
