@@ -63,6 +63,10 @@ async def on_message(message):
             reponse = "tirana!"
         elif "capital of germany" in contenu_texte:
             reponse = "berlin!"
+        elif "capital of italia" in contenu_texte:
+            reponse = "roma!"
+        elif "capital of england" in contenu_texte:
+            reponse = "london!"
         elif "capital of belgium" in contenu_texte:
             reponse = "brussels!"
         elif "capital of spain" in contenu_texte:
@@ -79,6 +83,10 @@ async def on_message(message):
             reponse = "rabat!"
         elif "capital of senegal" in contenu_texte:
             reponse = "dakar!"
+        elif "capital of canada" in contenu_texte:
+            reponse = "ottawa!"
+        elif "capital of philippines" in contenu_texte:
+            reponse = "manila!"
         elif "capital of china" in contenu_texte:
             reponse = "beijing!"
         elif "capital of india" in contenu_texte:
